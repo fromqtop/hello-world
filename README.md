@@ -3,3 +3,6 @@
 
 # editor
 ichi3270
+
+# note
+this is note
